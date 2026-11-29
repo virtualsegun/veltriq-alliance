@@ -115,7 +115,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 
 ### Explainers (Sunday)
 - [x] What is a firewall? (2026-11-22-what-is-a-firewall-firewall-installation-lagos.md)
-- [ ] What is the cloud, really?
+- [x] What is the cloud, really? (2026-11-29-what-is-the-cloud-data-center-solutions-nigeria.md)
 - [ ] What is a VPN and does your business need one?
 - [ ] What is zero trust security?
 - [ ] What is a domain, DNS and email authentication (SPF, DKIM, DMARC)?
