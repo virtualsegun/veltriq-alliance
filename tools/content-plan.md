@@ -1,8 +1,8 @@
-# Daily blog content plan
+# Blog content plan
 
-One post is published on the blog every day at about 8am WAT. This file sets the rules, the search keywords and the topic list. It is not published on the website (`tools/` is excluded in `_config.yml`).
+Two posts are published on the blog each week, on Monday and Wednesday at about 8am WAT. This file sets the rules, the search keywords and the topic list. It is not published on the website (`tools/` is excluded in `_config.yml`).
 
-To steer what gets written, edit the topic list below: add topics, reorder them, or delete ones you don't want. The next unused topic in the day's category is written first.
+To steer what gets written, edit the topic list below: add topics, reorder them, or delete ones you don't want. The next unused topic in the chosen section is written first.
 
 ## Who the posts are for
 
@@ -10,15 +10,20 @@ Business owners, managers and IT staff at small and medium-sized organisations i
 
 ## Weekly category rotation
 
-| Day | Category | Angle |
+| Day | Section of the topic list | Angle |
 | --- | --- | --- |
-| Monday | Cyber Security | Threats, protection and compliance |
-| Tuesday | Networking | Connectivity, Wi-Fi, cabling, SD-WAN |
-| Wednesday | Datacenter & Infrastructure | Servers, storage, backup, power, cloud |
-| Thursday | Managed Support | Running IT day to day, support, costs |
-| Friday | Systems Integration | Making systems work together, Microsoft 365, identity |
-| Saturday | Cyber Security | Staff awareness and practical tips anyone can follow |
-| Sunday | Any category | Plain-English explainer ("What is…?") |
+| Monday | Cyber Security | Threats, protection, compliance and staff awareness |
+| Wednesday | Rotates (see below) | Everything else |
+
+On Wednesday, take the next section in this cycle: Networking, Datacenter & Infrastructure, Managed Support, Systems Integration, Explainers, then back to Networking. To find where the cycle is, look at the most recent Wednesday post in `_posts/` and its section in the topic list, and take the section after it.
+
+| Section | Angle |
+| --- | --- |
+| Networking | Connectivity, Wi-Fi, cabling, SD-WAN |
+| Datacenter & Infrastructure | Servers, storage, backup, power, cloud |
+| Managed Support | Running IT day to day, support, costs |
+| Systems Integration | Making systems work together, Microsoft 365, identity |
+| Explainers | Plain-English "What is…?" posts, filed under the closest category |
 
 ## Search keywords
 
