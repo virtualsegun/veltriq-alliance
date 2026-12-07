@@ -51,7 +51,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 - [x] Multi-factor authentication: why passwords alone are no longer enough (2026-11-23-multi-factor-authentication-for-business.md)
 - [x] Business email compromise: how fake invoice scams work and how to stop them (2026-11-28-business-email-compromise-email-security-fake-invoices.md)
 - [x] Firewall vs antivirus: what each one does and why you need both (2026-11-30-firewall-vs-antivirus-endpoint-protection.md)
-- [ ] What a penetration test is, and when your business needs one
+- [x] What a penetration test is, and when your business needs one (2026-12-07-penetration-testing-nigeria-when-your-business-needs-one.md)
 - [ ] NDPA compliance checklist for small and medium businesses
 - [ ] Security awareness training: building a human firewall
 - [ ] Protecting your business on public Wi-Fi and while travelling
