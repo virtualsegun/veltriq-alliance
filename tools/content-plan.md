@@ -52,7 +52,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 - [x] Business email compromise: how fake invoice scams work and how to stop them (2026-11-28-business-email-compromise-email-security-fake-invoices.md)
 - [x] Firewall vs antivirus: what each one does and why you need both (2026-11-30-firewall-vs-antivirus-endpoint-protection.md)
 - [x] What a penetration test is, and when your business needs one (2026-12-07-penetration-testing-nigeria-when-your-business-needs-one.md)
-- [ ] NDPA compliance checklist for small and medium businesses
+- [x] NDPA compliance checklist for small and medium businesses (2026-12-14-ndpa-compliance-checklist-small-medium-businesses.md)
 - [ ] Security awareness training: building a human firewall
 - [ ] Protecting your business on public Wi-Fi and while travelling
 - [ ] Password managers for teams: a practical guide
