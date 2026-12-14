@@ -1,6 +1,6 @@
 ---
 title: "NDPA compliance checklist for small and medium businesses"
-description: "A plain-English NDPA compliance checklist for Nigerian SMEs: the first steps to take on lawful use of data, privacy notices, suppliers, staff and breach readiness."
+description: "A plain-English NDPA compliance checklist for Nigerian SMEs: first steps on lawful data use, privacy notices, suppliers, staff training and breach readiness."
 date: 2026-12-14 08:00:00 +0100
 category: Cyber Security
 author: Veltriq Alliance Team
@@ -26,7 +26,7 @@ You cannot protect what you have not listed. Make a simple table, in a spreadshe
 - Who can see it.
 - How long you keep it.
 
-This **data inventory** is the foundation for everything else. Most businesses are surprised by how many copies they find on personal laptops and in old email attachments.
+This **data inventory** is the foundation for everything else. Expect surprises, such as copies on personal laptops.
 
 ## Step 2: Know your lawful basis
 
@@ -54,8 +54,6 @@ Make a list of every supplier that touches personal data: payroll, accounting, c
 2. Make sure your contract requires them to protect it and to tell you quickly about a breach.
 3. Ask how data leaves Nigeria, if at all. Transfers abroad need appropriate safeguards or an adequate level of protection in the destination country.
 
-Popular platforms such as Microsoft 365 publish documentation on where data is stored and how it is protected, which helps with this review.
-
 ## Step 7: Secure the data
 
 The Act expects "appropriate technical and organisational measures". For a small business, a sensible baseline looks like this:
@@ -76,7 +74,7 @@ If a personal data breach is likely to put people at risk, you must notify the N
 4. Who writes to the NDPC and to customers.
 5. Where the incident is recorded.
 
-Run a short practice session once a year. A plan you have never read aloud will not survive a real incident.
+Practise it once a year.
 
 ## Step 9: Train your staff and handle requests
 
@@ -84,10 +82,10 @@ Most breaches begin with a human mistake: a misdirected email, a weak password o
 
 ## Keep a paper trail
 
-Regulators value evidence. Keep your data inventory, privacy notice, supplier list, training records and breach plan in one folder, dated and reviewed at least once a year. For high-risk activities such as large-scale monitoring or sensitive health data, carry out a data protection impact assessment before you begin.
+Keep your data inventory, privacy notice, supplier list, training records and breach plan in one folder, reviewed at least once a year. For high-risk activities such as large-scale monitoring, carry out a data protection impact assessment first.
 
 ## Where to go from here
 
-Do not try to finish everything at once. Complete the data inventory and a breach plan first, then work down the list. Progress you can show is better than a perfect plan that never starts.
+Do not try to finish everything at once. Complete the data inventory and a breach plan first, then work down the list.
 
 Veltriq Alliance helps organisations in Lagos and across Nigeria put the technical side of data protection in place, from access controls and encryption to monitoring and backups, through our [cyber security services](/services.html#security). If you want an honest view of where your systems stand, [contact us](/contact.html) to talk it through.
