@@ -53,7 +53,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 - [x] Firewall vs antivirus: what each one does and why you need both (2026-11-30-firewall-vs-antivirus-endpoint-protection.md)
 - [x] What a penetration test is, and when your business needs one (2026-12-07-penetration-testing-nigeria-when-your-business-needs-one.md)
 - [x] NDPA compliance checklist for small and medium businesses (2026-12-14-ndpa-compliance-checklist-small-medium-businesses.md)
-- [ ] Security awareness training: building a human firewall
+- [x] Security awareness training: building a human firewall (2026-12-21-security-awareness-training-nigerian-businesses.md)
 - [ ] Protecting your business on public Wi-Fi and while travelling
 - [ ] Password managers for teams: a practical guide
 - [ ] Endpoint protection explained: keeping laptops and phones safe
