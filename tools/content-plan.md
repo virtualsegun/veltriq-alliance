@@ -54,7 +54,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 - [x] What a penetration test is, and when your business needs one (2026-12-07-penetration-testing-nigeria-when-your-business-needs-one.md)
 - [x] NDPA compliance checklist for small and medium businesses (2026-12-14-ndpa-compliance-checklist-small-medium-businesses.md)
 - [x] Security awareness training: building a human firewall (2026-12-21-security-awareness-training-nigerian-businesses.md)
-- [ ] Protecting your business on public Wi-Fi and while travelling
+- [x] Protecting your business on public Wi-Fi and while travelling (2026-12-28-public-wifi-security-business-travel-nigeria.md)
 - [ ] Password managers for teams: a practical guide
 - [ ] Endpoint protection explained: keeping laptops and phones safe
 - [ ] How to respond in the first hour of a cyber attack
