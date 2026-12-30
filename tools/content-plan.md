@@ -86,7 +86,7 @@ Tick a topic (`[x]`) when its post is published. Add the post's file name after 
 - [x] The 3-2-1 backup rule and why every business needs it (2026-11-11-3-2-1-backup-rule-for-business.md)
 - [x] Cloud, on-premises or hybrid: choosing where your systems should live (2026-11-18-hybrid-cloud-nigeria-cloud-or-on-premises.md)
 - [x] Choosing a UPS: sizing, runtime and battery types (2026-11-25-choosing-a-ups-power-protection-sizing-runtime-batteries.md)
-- [ ] Virtualisation explained: getting more from fewer servers
+- [x] Virtualisation explained: getting more from fewer servers (2026-12-30-virtualisation-explained-fewer-servers-server-room.md)
 - [ ] Disaster recovery planning: RTO and RPO in plain English
 - [ ] Server room cooling: keeping equipment healthy in a hot climate
 - [ ] When to replace an ageing server
